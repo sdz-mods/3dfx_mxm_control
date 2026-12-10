@@ -490,7 +490,7 @@ static void help(void)
 		title = "Framebuffer Memory";
 		l1 = "Framebuffer size reserved on the card. Stored";
 		l2 = "on the card; takes effect after a reboot.";
-		l3 = "Avoid 64 MB under Windows 98.";
+		l3 = "64 MB on Windows 98 requires the vsa64fix.exe patch.";
 		break;
 	case ITEM_BLANK:
 		title = "VSA NT Blank Fix";

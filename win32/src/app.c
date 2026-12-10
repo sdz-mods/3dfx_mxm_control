@@ -310,7 +310,7 @@ static void show_help_contents(void)
 		"Core/Memory Clock applies immediately after Apply and is not stored "
 		"on the card.\r\n"
 		"Framebuffer Memory is stored on the card and takes effect after reboot. "
-		"64 MB is not recommended for Windows 98.\r\n"
+		"64 MB on Windows 98 requires the vsa64fix.exe patch.\r\n"
 		"VSA NT Blank Fix is stored on the card and takes effect after a "
 		"resolution change or display mode reset.\r\n\r\n"
 		"IMAGE & PANEL TAB\r\n"
@@ -495,7 +495,7 @@ static void show_setting_help(int id)
 		set_help_text("Core/Memory Clock applies immediately after Apply.");
 		break;
 	case ID_FB:
-		set_help_text("Framebuffer Memory is stored on the MXM card and takes effect after reboot. Avoid 64 MB on Windows 98.");
+		set_help_text("Framebuffer Memory is stored on the MXM card and takes effect after reboot. 64 MB on Windows 98 requires the vsa64fix.exe patch.");
 		break;
 	case ID_BLANK:
 		set_help_text("Blank Fix is stored on the MXM card and takes effect after a resolution change or display mode reset.");
