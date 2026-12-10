@@ -312,7 +312,8 @@ static void show_help_contents(void)
 		"Framebuffer Memory is stored on the card and takes effect after reboot. "
 		"64 MB on Windows 98 requires the vsa64fix.exe patch.\r\n"
 		"VSA NT Blank Fix is stored on the card and takes effect after a "
-		"resolution change or display mode reset.\r\n\r\n"
+		"resolution change or display mode reset.\r\n"
+		"Not needed with a VSA100-dvi-shiftfix driver patch.\r\n\r\n"
 		"IMAGE & PANEL TAB\r\n"
 		"Force 4:3 for DOS modes pillarboxes DOS-era video modes - both text "
 		"modes and graphics modes (e.g. 640x400, 640x350, 720x350, 720x400) - "
@@ -498,7 +499,9 @@ static void show_setting_help(int id)
 		set_help_text("Framebuffer Memory is stored on the MXM card and takes effect after reboot. 64 MB on Windows 98 requires the vsa64fix.exe patch.");
 		break;
 	case ID_BLANK:
-		set_help_text("Blank Fix is stored on the MXM card and takes effect after a resolution change or display mode reset.");
+		set_help_text("Not needed with a VSA100-dvi-shiftfix driver patch. "
+			"Otherwise, compensates for the NT driver's digital-image shift. "
+			"Stored on the MXM card; takes effect after a resolution change or display mode reset.");
 		break;
 	case ID_DOS43:
 		set_help_text("Force 4:3 pillarboxes DOS-era video modes - both text modes and graphics modes (e.g. 640x400, 640x350, 720x350, 720x400) - so they display in their intended 4:3 shape instead of stretched to fill the panel. Stored on the card.");

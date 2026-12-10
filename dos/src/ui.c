@@ -494,8 +494,8 @@ static void help(void)
 		break;
 	case ITEM_BLANK:
 		title = "VSA NT Blank Fix";
-		l1 = "Shifts the VSA output right to work around an NT";
-		l2 = "blanking quirk; the onboard FPGA compensates.";
+		l1 = "Compensates for the NT driver's image shift.";
+		l2 = "Not needed with a VSA100-dvi-shiftfix driver patch.";
 		l3 = "Stored on the card; needs a mode change.";
 		break;
 	case ITEM_BACKLIGHT:
